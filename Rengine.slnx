@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Rengine.Snow/Rengine.Snow.csproj" />
+    <Project Path="src/Rengine/Rengine.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Rengine.Tests/Rengine.Tests.csproj" />
+  </Folder>
+</Solution>
